@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Native builds and OS files
+android/
+ios/
+.DS_Store
+Thumbs.db
