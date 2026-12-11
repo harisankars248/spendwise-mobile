@@ -4,7 +4,7 @@ The Android and iOS app for **SpendWise**, a personal expense and budget tracker
 
 The backend is a separate repository, [spendwise-api](https://github.com/harisankars248/spendwise-api).
 
-> **Status: not built yet.** This repository holds this README only. There is no application code, dependency or build configuration.
+> **Status: not built yet.** The folder structure and an empty entry point exist ([ARCHITECTURE.md](ARCHITECTURE.md)). There are no screens, navigation, dependencies or build configuration, so it cannot run yet.
 
 ## Principles
 
@@ -64,7 +64,7 @@ platform/     secure storage, permissions, notifications, lifecycle, file sharin
 core/         API client, generated types, queries, formatting, validation, translations
 ```
 
-None of these folders exists yet.
+These folders exist and are otherwise empty. Domain logic will be grouped as `core/<area>/<domain>/`.
 
 ## Setup and development
 
@@ -114,7 +114,8 @@ These conventions are proposed and are finalised per feature at design.
 | Specifications for epics 009 to 024 | Pending approval |
 | React Native, Expo and TypeScript | Approved |
 | Technical design | Not started |
-| Application code | Not started |
+| Folder structure and entry point | Created |
+| Business functionality | Not started |
 
 ## Upcoming work
 
@@ -125,7 +126,7 @@ These conventions are proposed and are finalised per feature at design.
    - Screen readers and large system text
    - Money formatting and decimal input on the oldest supported versions
    - Long list performance
-3. Project scaffolding and CI.
+3. Dependency and build configuration, and CI.
 4. Sign-up, accounts and recording money, then planning features, reports and the assistant.
 
 Product documents, specifications and decision records are kept in the SpendWise workspace repository.
